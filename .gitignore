@@ -17,3 +17,28 @@ pyvenv.cfg
 **/test-artifacts/*
 **/.tox/*
 **/dist/*
+
+# Cargo
+target/
+
+# Source binaries live under the crate. The pattern above ignores every bin directory.
+!mhs5200-rs/src/bin/
+!mhs5200-rs/src/bin/**
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.pdf
+*.dvi
+*.ps
+*.eps
+*.figlist
+*.makefile
+*.auxlock
