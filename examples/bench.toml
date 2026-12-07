@@ -1,0 +1,25 @@
+output_on = true
+
+[device]
+port = "/dev/ttyUSB0"
+
+[channel.1]
+wave = "sine"
+frequency_hz = 1000.0
+amplitude_v = 1.0
+offset_v = 0.0
+phase_deg = 0
+duty_percent = 50.0
+
+[channel.2]
+wave = "square"
+frequency_hz = 440.0
+amplitude_v = 0.5
+offset_v = 0.0
+phase_deg = 0
+duty_percent = 50.0
+
+[[sequence]]
+delay_ms = 200
+channel = 1
+frequency_hz = 880.0
