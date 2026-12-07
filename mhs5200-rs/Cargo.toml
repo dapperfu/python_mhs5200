@@ -1,0 +1,32 @@
+[package]
+name = "mhs5200-rs"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Control an MHS-5200 dual-channel signal generator over serial."
+publish = false
+
+[lib]
+name = "mhs5200"
+path = "src/lib.rs"
+
+[[bin]]
+name = "mhs5200-apply"
+path = "src/bin/mhs5200-apply.rs"
+
+[[bin]]
+name = "mhs5200-tui"
+path = "src/bin/mhs5200-tui.rs"
+
+[features]
+hardware = []
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+crossterm = "0.28"
+ratatui = "0.29"
+serde = { version = "1", features = ["derive"] }
+serialport = "4"
+thiserror = "2"
+toml = "0.8"
