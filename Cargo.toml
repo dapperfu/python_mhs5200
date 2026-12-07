@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = ["mhs5200-rs"]
+
+[workspace.package]
+edition = "2024"
+license = "BSD-3-Clause"
+authors = ["Jed Frey <jed@jed-frey.com>"]
